@@ -1,0 +1,72 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Django
+# =========================
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Archivos de migraciones compilados
+**/migrations/__pycache__/
+
+# =========================
+# Entornos virtuales
+# =========================
+.env
+.env.*
+venv/
+.venv/
+ENV/
+env/
+virtualenv/
+
+# =========================
+# Variables de entorno
+# =========================
+.env
+.env.local
+.env.production
+.env.dev
+
+# =========================
+# Archivos estáticos recopilados
+# =========================
+staticfiles/
+
+# =========================
+# Archivos de testing / coverage
+# =========================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# =========================
+# IDEs y editores
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Otros
+# =========================
+*.bak
+*.tmp

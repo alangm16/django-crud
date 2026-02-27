@@ -1,0 +1,13 @@
+{% extends 'layouts/base.html' %}
+
+{% load static%}
+
+{% block content %}
+
+<h1> {{title}} </h1>
+
+<img src="{% static 'arte.jpg'%}" alt="" width="40px">
+
+<p> Esta es una página principal para mostrar información básica </p>
+
+{% endblock %}
